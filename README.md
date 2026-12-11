@@ -139,4 +139,4 @@ Developed as a collaborative healthcare technology project by a team of three me
 
 **Disclaimer**
 
-SymptoCare is an educational and healthcare-support project. Its AI-generated predictions and report interpretations are intended for preliminary informational assistance and are not substitutes for professional medical diagnosis, treatment, or emergency medical services.
+Pharmatrack is an educational and healthcare-support project. Its AI-generated predictions and report interpretations are intended for preliminary informational assistance and are not substitutes for professional medical diagnosis, treatment, or emergency medical services.
