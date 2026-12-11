@@ -115,7 +115,7 @@ The application follows a modular architecture connecting the Android interface,
         |          |           |
         v          v           v
     AI / NLP    MySQL DB   External APIs
-        |                        |
+        |                           |
     +------------+------+          +------+---------+
     |            |      |          |      |         |
     Clinical   LaBSE LangGraph   Twilio    OCR     API
