@@ -115,16 +115,15 @@ The application follows a modular architecture connecting the Android interface,
         |          |           |
         v          v           v
     AI / NLP    MySQL DB   External APIs
-        |                    |
-   +----+------+          +--+---------+
-   |    |      |          |            |
-Clinical LaBSE LangGraph  Twilio    OCR API
- BERT   /IndicBERT         News API
-        |
-        v
-  Healthcare Guidance,
-  Report Understanding
-  and Predictions
+        |                        |
+    +------------+------+          +------+---------+
+    |            |      |          |      |         |
+    Clinical   LaBSE LangGraph   Twilio    OCR     API
+    BERT   
+    |
+    v
+    Healthcare Guidance,
+    Report Understanding and Predictions
 
 ### Prerequisites
 
