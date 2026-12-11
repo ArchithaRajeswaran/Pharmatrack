@@ -1,5 +1,5 @@
-**Pharmatrack – AI-Powered Multilingual Healthcare Assistant**
-    SymptoCare is an AI-powered multilingual healthcare assistant designed to make basic healthcare information and assistance more accessible, particularly for rural communities, elderly individuals, and people facing language and digital-literacy barriers.
+**Pharmatrack – AI-Powered Multilingual Healthcare Assistant :**
+   Pharmatrack is an AI-powered multilingual healthcare assistant designed to make basic healthcare information and assistance more accessible, particularly for rural communities, elderly individuals, and people facing language and digital-literacy barriers.
     The application combines Natural Language Processing (NLP), machine learning, OCR, voice interaction, and emergency communication to provide users with an integrated healthcare support platform.
     It helps users understand symptoms, interpret laboratory reports, monitor basic health indicators, manage medication reminders, and access emergency assistance.
 
