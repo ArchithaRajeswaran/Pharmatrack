@@ -1,0 +1,108 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#1B2264">
+
+    <!-- TOP CURVED IMAGE (custom view) -->
+    <com.example.deepbluefrontend.CurvedTopView
+        android:id="@+id/topCurved"
+        android:layout_width="match_parent"
+        android:layout_height="565dp"
+        android:background="@drawable/login_gradient">
+
+        <ImageView
+            android:id="@+id/loginImage"
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:alpha="0.90"
+            android:scaleType="centerCrop"
+            android:src="@drawable/login" />
+    </com.example.deepbluefrontend.CurvedTopView>
+
+    <!-- GLASS CARD -->
+    <LinearLayout
+        android:id="@+id/cardLayout"
+        android:layout_width="match_parent"
+        android:layout_height="328dp"
+        android:layout_below="@+id/topCurved"
+        android:layout_alignParentBottom="true"
+        android:layout_marginTop="-185dp"
+        android:background="@drawable/glass_bg"
+        android:clipChildren="false"
+        android:clipToPadding="false"
+        android:orientation="vertical"
+        android:padding="28dp">
+
+        <!-- EMAIL FIELD -->
+        <TextView
+            android:id="@+id/title"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_gravity="center"
+            android:paddingBottom="25dp"
+            android:text="Welcome Back!"
+            android:textColor="#FFFFFF"
+            android:textSize="24sp"
+            android:textStyle="bold" />
+
+        <EditText
+            android:id="@+id/emailInput"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/glass_field"
+            android:hint="Email"
+            android:padding="12dp"
+            android:textColor="#29026D"
+            android:textColorHint="#E0E0E0" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="15dp" />
+
+        <!-- PASSWORD FIELD -->
+        <EditText
+            android:id="@+id/passwordInput"
+            android:layout_width="match_parent"
+            android:layout_height="50dp"
+            android:background="@drawable/glass_field"
+            android:hint="Password"
+            android:inputType="textPassword"
+            android:padding="12dp"
+            android:textColor="#1E0250"
+            android:textColorHint="#E0E0E0" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="25dp" />
+
+        <!-- LOGIN BUTTON -->
+        <androidx.appcompat.widget.AppCompatButton
+            android:id="@+id/loginBtn"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:background="@drawable/login_button"
+            android:elevation="0dp"
+            android:stateListAnimator="@null"
+            android:text="Login"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold" />
+
+        <Space
+            android:layout_width="match_parent"
+            android:layout_height="14dp" />
+
+        <!-- SIGNUP LINK -->
+        <TextView
+            android:id="@+id/signupLink"
+            android:layout_width="wrap_content"
+            android:layout_height="37dp"
+            android:layout_gravity="center"
+            android:clickable="true"
+            android:focusable="true"
+            android:text="Create an Account"
+            android:textColor="#FFFFFF"
+            android:textSize="17dp" />
+    </LinearLayout>
+
+</RelativeLayout>
